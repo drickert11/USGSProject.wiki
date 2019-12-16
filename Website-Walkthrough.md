@@ -2,6 +2,8 @@ Welcome to the USGSProject wiki!
 
 <img src="https://cdn.discordapp.com/attachments/617067589675384944/652254865636065280/unknown.png" alt="Home Page">
 
+[ ![](https://cdn.discordapp.com/attachments/617067589675384944/652254865636065280/unknown.png)](https://cdn.discordapp.com/attachments/617067589675384944/652254865636065280/unknown.png)
+
 Upon entering the site, you are greeted at the homepage with options to Register or Login. Registering will prompt a form:
 
 
